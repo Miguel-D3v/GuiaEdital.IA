@@ -1,0 +1,42 @@
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+
+# Google / Azure / cloud credentials
+credentials.json
+service-account*.json
+application_default_credentials.json
+.azure/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Logs and local databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
