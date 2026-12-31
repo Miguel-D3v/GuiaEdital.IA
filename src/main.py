@@ -8,6 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from core.database import check_database
 from modules.ranking.router import router as ranking_router
 from modules.chat.auth.router import router as chat_auth_router
+from modules.chat.assistant.router import router as chat_assistant_router
 
 
 app = FastAPI(
@@ -40,3 +41,4 @@ def health_check() -> dict[str, str]:
 
 app.include_router(ranking_router, prefix="/api/v1")
 app.include_router(chat_auth_router, prefix="/api/v1")
+app.include_router(chat_assistant_router, prefix="/api/v1")
